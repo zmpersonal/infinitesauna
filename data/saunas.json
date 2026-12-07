@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T22:43:55+00:00",
+  "generated_at": "2026-12-07T23:03:11+00:00",
   "currency": "USD",
   "products": [
     {
@@ -26,7 +26,7 @@
           "price": 6738.9,
           "reference_price": 13197.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -54,7 +54,7 @@
           "price": 5190.5,
           "reference_price": 10985.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -64,7 +64,7 @@
       "brand": "Almost Heaven Saunas",
       "model": "1-044-208|AHKIP60PKGUS|LEDBARSC",
       "title": "Hillsboro 2 Person Indoor Sauna",
-      "price": 4769.1,
+      "price": 5299.0,
       "reference_price": 6298.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0555/6355/0889/files/Almost_Heaven_Saunas_3_Hillsboro.png?v=1755900118",
@@ -81,10 +81,10 @@
         {
           "retailer": "Almost Heaven Direct",
           "url": "https://almostheaven.com/products/hillsboro-2-person-indoor-sauna",
-          "price": 4769.1,
+          "price": 5299.0,
           "reference_price": 6298.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 46
@@ -94,7 +94,7 @@
       "brand": "Almost Heaven Saunas",
       "model": "4020741|AHKIP60PKGUS|LEDBARSC",
       "title": "Sutton 2-person Indoor Sauna",
-      "price": 4515.3,
+      "price": 5017.0,
       "reference_price": 7238.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0555/6355/0889/products/Element_Sutton_white_Background.jpg?v=1742848409",
@@ -110,10 +110,10 @@
         {
           "retailer": "Almost Heaven Direct",
           "url": "https://almostheaven.com/products/sutton-2-person-indoor-sauna",
-          "price": 4515.3,
+          "price": 5017.0,
           "reference_price": 7238.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -143,7 +143,7 @@
           "price": 11438.7,
           "reference_price": 16341.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 46
@@ -172,7 +172,7 @@
           "price": 10691.1,
           "reference_price": 18843.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -201,7 +201,7 @@
           "price": 11590.6,
           "reference_price": 20128.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -229,7 +229,7 @@
           "price": 12357.1,
           "reference_price": 21223.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -258,7 +258,7 @@
           "price": 9892.4,
           "reference_price": 17702.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -268,8 +268,8 @@
       "brand": "Almost Heaven Saunas",
       "model": "4026002|AHKIP80PKG|LEDKITSC",
       "title": "Nitro 4-6 Person Cube Sauna",
-      "price": 10957.0,
-      "reference_price": null,
+      "price": 8765.6,
+      "reference_price": 14682.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0555/6355/0889/files/Nitro_TP_Lifestyle_M3_Large_1_1.jpg?v=1793911072",
       "source_urls": [
@@ -282,10 +282,10 @@
         {
           "retailer": "Almost Heaven Direct",
           "url": "https://almostheaven.com/products/nitro-4-6-person-cube-sauna",
-          "price": 10957.0,
-          "reference_price": null,
+          "price": 8765.6,
+          "reference_price": 14682.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -343,7 +343,7 @@
           "price": 5336.8,
           "reference_price": 13685.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -353,7 +353,7 @@
       "brand": "Almost Heaven Saunas",
       "model": "AHBRL64RU|CLRDOORSML|NOWINDOW|AHKIP60PKGUS|LEDKITSC",
       "title": "Salem 2 Person Barrel Sauna",
-      "price": 4036.5,
+      "price": 4485.0,
       "reference_price": 7684.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0555/6355/0889/products/Barrel_Detail_Salem_Glass_1.jpg?v=1767386102",
@@ -367,10 +367,10 @@
         {
           "retailer": "Almost Heaven Direct",
           "url": "https://almostheaven.com/products/salem-2-person-barrel-sauna",
-          "price": 4036.5,
+          "price": 4485.0,
           "reference_price": 7684.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -410,7 +410,7 @@
       "brand": "Almost Heaven Saunas",
       "model": "AHBRL65RU|CLRDOORSML|NOWINDOW|AHKIP60PKGUS|LEDKITSC",
       "title": "Watoga 2-4 Person Barrel Sauna",
-      "price": 4665.6,
+      "price": 5184.0,
       "reference_price": 8459.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0555/6355/0889/files/Watoga_Classic_Barrel_Ashley_R_edit.png?v=1766499878",
@@ -424,10 +424,10 @@
         {
           "retailer": "Almost Heaven Direct",
           "url": "https://almostheaven.com/products/watoga-2-4-person-barrel-sauna",
-          "price": 4665.6,
+          "price": 5184.0,
           "reference_price": 8459.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -484,7 +484,7 @@
           "price": 5302.5,
           "reference_price": 11774.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -513,7 +513,7 @@
           "price": 6252.4,
           "reference_price": 14040.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -541,7 +541,7 @@
           "price": 5983.6,
           "reference_price": 13440.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -568,7 +568,7 @@
           "price": 6190.8,
           "reference_price": 13895.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -597,7 +597,7 @@
           "price": 6358.1,
           "reference_price": 14208.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -607,8 +607,8 @@
       "brand": "Almost Heaven Saunas",
       "model": "AHBRLWEST77RU|AHKIP80PKG",
       "title": "Weston 4-6 Person Flat Bottom Barrel Sauna",
-      "price": 6999.0,
-      "reference_price": null,
+      "price": 5599.2,
+      "reference_price": 10569.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0555/6355/0889/files/DSC09259_copy_1.jpg?v=1792694599",
       "source_urls": [
@@ -626,10 +626,10 @@
         {
           "retailer": "Almost Heaven Direct",
           "url": "https://almostheaven.com/products/weston-4-6-person-flat-bottom-barrel-sauna",
-          "price": 6999.0,
-          "reference_price": null,
+          "price": 5599.2,
+          "reference_price": 10569.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 62
@@ -658,7 +658,7 @@
           "price": 6252.4,
           "reference_price": 13326.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -668,7 +668,7 @@
       "brand": "Almost Heaven Saunas",
       "model": "AHCPY65RU|CLRDOORSML|NOWINDOW|AHKIP60PKGUS|LEDKITSC",
       "title": "Vienna 2 Person Canopy Barrel Sauna",
-      "price": 4665.6,
+      "price": 5184.0,
       "reference_price": 10128.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0555/6355/0889/products/Barrel_Canopy_Vienna_glass_door_white_bg.jpg?v=1742848382",
@@ -684,10 +684,10 @@
         {
           "retailer": "Almost Heaven Direct",
           "url": "https://almostheaven.com/products/vienna-2-person-canopy-barrel-sauna",
-          "price": 4665.6,
+          "price": 5184.0,
           "reference_price": 10128.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -697,7 +697,7 @@
       "brand": "Almost Heaven Saunas",
       "model": "AHCPY66RU|CLRDOORSML|NOWINDOW|AHKIP60PKGUS|LEDKITSC",
       "title": "Audra 2-4 Person Canopy Barrel Sauna",
-      "price": 6817.5,
+      "price": 7575.0,
       "reference_price": 11139.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0555/6355/0889/files/Onyx_HT_A_2048x2048_8f7e392f-9c00-4020-9e17-c4202c03764a.jpg?v=1767389767",
@@ -711,10 +711,10 @@
         {
           "retailer": "Almost Heaven Direct",
           "url": "https://almostheaven.com/products/audra-2-4-person-canopy-barrel-sauna",
-          "price": 6817.5,
+          "price": 7575.0,
           "reference_price": 11139.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -741,7 +741,7 @@
           "price": 6252.4,
           "reference_price": 14040.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -768,7 +768,7 @@
           "price": 6358.1,
           "reference_price": 14208.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -796,7 +796,7 @@
           "price": 9859.5,
           "reference_price": 15399.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -824,7 +824,7 @@
           "price": 5877.9,
           "reference_price": 12286.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -853,7 +853,7 @@
           "price": 5078.5,
           "reference_price": 13595.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -881,7 +881,7 @@
           "price": 4788.0,
           "reference_price": 6840.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -909,7 +909,7 @@
           "price": 4199.99,
           "reference_price": 5999.99,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -919,7 +919,7 @@
       "brand": "Almost Heaven Saunas",
       "model": "AHLGN1PRU|CLRINDLRG|AHKIP60PKGUS|LEDKITSC",
       "title": "Logan 1 Person Indoor Sauna",
-      "price": 3754.8,
+      "price": 4172.0,
       "reference_price": 7307.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0555/6355/0889/files/Almost_Heaven_Saunas_2_Logan.png?v=1755899083",
@@ -935,10 +935,10 @@
         {
           "retailer": "Almost Heaven Direct",
           "url": "https://almostheaven.com/products/logan-1-person-indoor-sauna",
-          "price": 3754.8,
+          "price": 4172.0,
           "reference_price": 7307.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -968,7 +968,7 @@
           "price": 4515.0,
           "reference_price": 12749.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 35
@@ -996,7 +996,7 @@
           "price": 5464.2,
           "reference_price": 13676.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -1026,7 +1026,7 @@
           "price": 5126.8,
           "reference_price": 13574.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 35
@@ -1036,7 +1036,7 @@
       "brand": "Almost Heaven Saunas",
       "model": "AHSERENA3PRU|AHKIP60PKGUS|LEDKITLC",
       "title": "Serena 3 Person Indoor Sauna",
-      "price": 4252.5,
+      "price": 4725.0,
       "reference_price": 9120.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0555/6355/0889/files/Serena_Vision3PNaturalA.jpg?v=1742848443",
@@ -1051,10 +1051,10 @@
         {
           "retailer": "Almost Heaven Direct",
           "url": "https://almostheaven.com/products/serena-3-person-indoor-sauna",
-          "price": 4252.5,
+          "price": 4725.0,
           "reference_price": 9120.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -1081,7 +1081,7 @@
           "price": 7455.0,
           "reference_price": 18456.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -1091,7 +1091,7 @@
       "brand": "Almost Heaven Saunas",
       "model": "AHSPECT2PRU|AHKIP60PKGUS|LEDKITSC",
       "title": "Spectacle 2 Person Indoor Sauna",
-      "price": 4192.2,
+      "price": 4658.0,
       "reference_price": 8888.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0555/6355/0889/files/Spectacle_Vision2PNaturalA.jpg?v=1742848439",
@@ -1106,10 +1106,10 @@
         {
           "retailer": "Almost Heaven Direct",
           "url": "https://almostheaven.com/products/spectacle-2-person-indoor-sauna",
-          "price": 4192.2,
+          "price": 4658.0,
           "reference_price": 8888.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -1137,7 +1137,7 @@
           "price": 5723.2,
           "reference_price": 12430.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -1164,7 +1164,7 @@
           "price": 27814.5,
           "reference_price": 50565.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -1191,7 +1191,7 @@
           "price": 7761.6,
           "reference_price": 15133.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -1218,7 +1218,7 @@
           "price": 6092.8,
           "reference_price": 13001.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -1247,7 +1247,7 @@
           "price": 13756.4,
           "reference_price": 21081.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -1305,7 +1305,7 @@
           "price": 5162.49,
           "reference_price": 8634.99,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 43
@@ -1364,7 +1364,7 @@
           "price": 9963.1,
           "reference_price": 27649.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -1394,7 +1394,7 @@
           "price": 8651.3,
           "reference_price": 17204.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 46
@@ -1422,7 +1422,7 @@
           "price": 6417.6,
           "reference_price": 13441.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -1432,7 +1432,7 @@
       "brand": "Almost Heaven Saunas",
       "model": "MK10001",
       "title": "Quick Ship - Hillsboro 2 Person Indoor Sauna",
-      "price": 5668.2,
+      "price": 6298.0,
       "reference_price": 6298.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0555/6355/0889/files/Almost_Heaven_Saunas_3_Hillsboro.png?v=1755900118",
@@ -1449,10 +1449,10 @@
         {
           "retailer": "Almost Heaven Direct",
           "url": "https://almostheaven.com/products/quick-ship-hillsboro-2-person-indoor-sauna",
-          "price": 5668.2,
+          "price": 6298.0,
           "reference_price": 6298.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 46
@@ -1480,7 +1480,7 @@
           "price": 9859.5,
           "reference_price": 15399.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -1508,7 +1508,7 @@
           "price": 5877.9,
           "reference_price": 9430.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -1537,7 +1537,7 @@
           "price": 8836.8,
           "reference_price": 12624.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -1547,7 +1547,7 @@
       "brand": "Almost Heaven Saunas",
       "model": "MK100015",
       "title": "Quick Ship Kit - Watoga 2-4 Person Barrel Sauna",
-      "price": 5564.7,
+      "price": 6183.0,
       "reference_price": 6183.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0555/6355/0889/files/Cozy_Backyard_Barrel_Sauna_at_Dusk.png?v=1792081651",
@@ -1564,10 +1564,10 @@
         {
           "retailer": "Almost Heaven Direct",
           "url": "https://almostheaven.com/products/watoga-2-4-person-barrel-sauna-kit",
-          "price": 5564.7,
+          "price": 6183.0,
           "reference_price": 6183.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 46
@@ -1577,7 +1577,7 @@
       "brand": "Almost Heaven Saunas",
       "model": "MK10002",
       "title": "Quick Ship - Auburn 2-3 Person Indoor Sauna",
-      "price": 6637.5,
+      "price": 7375.0,
       "reference_price": 8728.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0555/6355/0889/files/Almost_Heaven_Saunas_3_Auburn_800065c4-6f48-40f6-929c-f660efd5951b.png?v=1787331192",
@@ -1593,10 +1593,10 @@
         {
           "retailer": "Almost Heaven Direct",
           "url": "https://almostheaven.com/products/quick-ship-auburn-2-3-person-indoor-sauna",
-          "price": 6637.5,
+          "price": 7375.0,
           "reference_price": 8728.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -1606,7 +1606,7 @@
       "brand": "Almost Heaven Saunas",
       "model": "MK10005",
       "title": "Quick Ship - Audra 2-4 Person Canopy Barrel Sauna",
-      "price": 8075.7,
+      "price": 8973.0,
       "reference_price": 10740.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0555/6355/0889/files/Onyx_HT_A_2048x2048_8f7e392f-9c00-4020-9e17-c4202c03764a.jpg?v=1767389767",
@@ -1620,10 +1620,10 @@
         {
           "retailer": "Almost Heaven Direct",
           "url": "https://almostheaven.com/products/quick-ship-audra-2-4-person-canopy-barrel-sauna-1",
-          "price": 8075.7,
+          "price": 8973.0,
           "reference_price": 10740.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -1633,7 +1633,7 @@
       "brand": "Almost Heaven Saunas",
       "model": "MK10009",
       "title": "Quick Ship - Salem 2 Person Barrel Sauna",
-      "price": 6035.4,
+      "price": 6706.0,
       "reference_price": 7105.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0555/6355/0889/products/Barrel_Detail_Salem_Glass_1.jpg?v=1767386102",
@@ -1647,10 +1647,10 @@
         {
           "retailer": "Almost Heaven Direct",
           "url": "https://almostheaven.com/products/quick-ship-salem-2-person-barrel-sauna",
-          "price": 6035.4,
+          "price": 6706.0,
           "reference_price": 7105.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -1678,7 +1678,7 @@
           "price": 9963.1,
           "reference_price": 19946.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -1706,7 +1706,7 @@
           "price": 14179.9,
           "reference_price": 21686.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -1734,7 +1734,7 @@
           "price": 7505.4,
           "reference_price": 15006.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -1763,7 +1763,7 @@
           "price": 8855.0,
           "reference_price": 16934.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -2191,7 +2191,7 @@
           "price": 5724.0,
           "reference_price": 8742.19,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Solaci Home",
@@ -2199,7 +2199,7 @@
           "price": 6158.0,
           "reference_price": 7344.0,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 62
@@ -2236,7 +2236,7 @@
           "price": 6825.0,
           "reference_price": 10664.84,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Altered Physical",
@@ -2244,7 +2244,7 @@
           "price": 6840.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Solaci Home",
@@ -2252,7 +2252,7 @@
           "price": 7392.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Steam Sauna Supply",
@@ -2260,7 +2260,7 @@
           "price": 7392.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 69
@@ -2293,7 +2293,7 @@
           "price": 6782.5,
           "reference_price": 8478.13,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Solaci Home",
@@ -2301,7 +2301,7 @@
           "price": 5977.0,
           "reference_price": 6820.0,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 62
@@ -2331,7 +2331,7 @@
           "price": 7353.13,
           "reference_price": 15298.44,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 46
@@ -2364,7 +2364,7 @@
           "price": 7085.63,
           "reference_price": 8857.03,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Solaci Home",
@@ -2372,7 +2372,7 @@
           "price": 6137.0,
           "reference_price": 7368.0,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 62
@@ -2407,7 +2407,7 @@
           "price": 6478.0,
           "reference_price": 10226.56,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Solaci Home",
@@ -2415,7 +2415,7 @@
           "price": 5957.0,
           "reference_price": 1166.0,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 69
@@ -2448,7 +2448,7 @@
           "price": 6953.0,
           "reference_price": 10950.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Solaci Home",
@@ -2495,7 +2495,7 @@
           "price": 1999.0,
           "reference_price": 3499.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -2503,7 +2503,7 @@
           "price": 3499.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Paradise Bay Leisure Products",
@@ -2511,7 +2511,7 @@
           "price": null,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -2550,7 +2550,7 @@
           "price": 2299.0,
           "reference_price": 3999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -2558,7 +2558,7 @@
           "price": 3499.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -2566,7 +2566,7 @@
           "price": 3999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -2606,7 +2606,7 @@
           "price": 1999.0,
           "reference_price": 3499.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -2614,7 +2614,7 @@
           "price": 3499.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -2622,7 +2622,7 @@
           "price": 3499.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -2659,7 +2659,7 @@
           "price": 2299.0,
           "reference_price": 3999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -2667,7 +2667,7 @@
           "price": 3999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -2706,7 +2706,7 @@
           "price": 2299.0,
           "reference_price": 3999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -2714,7 +2714,7 @@
           "price": 3999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -2722,7 +2722,7 @@
           "price": 3999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -2759,7 +2759,7 @@
           "price": 1999.0,
           "reference_price": 3499.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -2767,7 +2767,7 @@
           "price": 3499.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -2807,7 +2807,7 @@
           "price": 3999.0,
           "reference_price": 5200.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -2815,7 +2815,7 @@
           "price": 3499.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -2823,7 +2823,7 @@
           "price": 3999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -2860,7 +2860,7 @@
           "price": 2899.0,
           "reference_price": 4999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -2868,9 +2868,65 @@
           "price": 4999.0,
           "reference_price": 4999.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
+      "data_completeness": 79
+    },
+    {
+      "model_key": "dyn-6202-03",
+      "brand": "Dynamic Saunas",
+      "model": "DYN-6202-03",
+      "title": "Dynamic Saunas Versailles Edition - Low EMF Far Infrared Sauna",
+      "price": 2299.0,
+      "reference_price": 3999.0,
+      "inhouse_url": "https://inhousewellness.com/products/dynamic-infrared-sauna-versailles",
+      "image": "https://cdn.shopify.com/s/files/1/0672/9757/4979/files/dynamic-saunas-versailles-edition-low-emf-far-infrared-sauna-219333.jpg?v=1770879169",
+      "source_urls": [
+        "https://inhousewellness.com/products/dynamic-infrared-sauna-versailles",
+        "https://goldendesigninc.com/products/dyn-6202-03-dynamic-low-emf-far-infrared-sauna-versailles-edition",
+        "https://goldendesigninc.com/products/dynamic-versailles-2-person-ultra-low-emf-far-ir-sauna-dyn-6202-03-elite",
+        "https://ampsrus.com/products/dynamic-versailles-2-person-ultra-low-emf-far-ir-sauna-dyn-6202-03-elite",
+        "https://ampsrus.com/products/dynamic-versailles-2-person-low-emf-far-ir-sauna-dyn-6202-03"
+      ],
+      "type": "Infrared",
+      "placement": "Indoor",
+      "emf": "Low",
+      "spectrum": "Far Infrared",
+      "red_light": true,
+      "voltage": "120V",
+      "amperage": "15A",
+      "wood": "Canadian Hemlock",
+      "retailer_offers": [
+        {
+          "retailer": "InHouse Wellness",
+          "url": "https://inhousewellness.com/products/dynamic-infrared-sauna-versailles",
+          "price": 2299.0,
+          "reference_price": 3999.0,
+          "source_type": "featured",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "retailer": "Ampsrus",
+          "url": "https://ampsrus.com/products/dynamic-versailles-2-person-low-emf-far-ir-sauna-dyn-6202-03",
+          "price": 3999.0,
+          "reference_price": null,
+          "source_type": "retailer",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "retailer": "Golden Designs Direct",
+          "url": "https://goldendesigninc.com/products/dynamic-versailles-2-person-ultra-low-emf-far-ir-sauna-dyn-6202-03-elite",
+          "price": 3999.0,
+          "reference_price": null,
+          "source_type": "manufacturer-direct",
+          "checked_at": "2026-12-07"
+        }
+      ],
+      "capacity": 2,
+      "plug": "Standard 120V outlet",
+      "max_temp": "Up to 140°F",
+      "weight": "335 lbs",
       "data_completeness": 79
     },
     {
@@ -2908,7 +2964,7 @@
           "price": 2499.0,
           "reference_price": 4999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -2916,7 +2972,7 @@
           "price": 3999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -2924,7 +2980,7 @@
           "price": 3999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -2963,7 +3019,7 @@
           "price": 2299.0,
           "reference_price": 3999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -2971,7 +3027,7 @@
           "price": 3999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -2979,7 +3035,7 @@
           "price": 1899.0,
           "reference_price": 3999.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -3019,7 +3075,7 @@
           "price": 2499.0,
           "reference_price": 4699.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -3027,7 +3083,7 @@
           "price": 4699.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3035,7 +3091,7 @@
           "price": 4699.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -3072,7 +3128,7 @@
           "price": 2699.0,
           "reference_price": 5999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3080,7 +3136,7 @@
           "price": 5999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -3116,7 +3172,7 @@
           "price": 3699.0,
           "reference_price": 7999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3124,9 +3180,107 @@
           "price": 3699.0,
           "reference_price": 7999.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
+      "data_completeness": 79
+    },
+    {
+      "model_key": "dyn-6215-05",
+      "brand": "Dynamic Saunas",
+      "model": "DYN-6215-05",
+      "title": "Dynamic Saunas DYN-6215-05 Lucca 2 Person Ultra Low EMF Far Infrared Sauna",
+      "price": 2899.0,
+      "reference_price": 5999.0,
+      "inhouse_url": "https://inhousewellness.com/products/dynamic-saunas-dyn-6215-05-lucca",
+      "image": "https://cdn.shopify.com/s/files/1/0672/9757/4979/files/DYN-6215-05_1.webp?v=1770885702",
+      "source_urls": [
+        "https://inhousewellness.com/products/dynamic-saunas-dyn-6215-05-lucca",
+        "https://goldendesigninc.com/products/new-2026-model-dynamic-lucca-2-person-low-emf-far-infrared-sauna-canadian-hemlock"
+      ],
+      "capacity": 2,
+      "type": "Infrared",
+      "placement": "Indoor",
+      "emf": "Ultra Low",
+      "spectrum": "Far Infrared",
+      "voltage": "120V",
+      "amperage": "15A",
+      "wood": "Canadian Hemlock",
+      "retailer_offers": [
+        {
+          "retailer": "InHouse Wellness",
+          "url": "https://inhousewellness.com/products/dynamic-saunas-dyn-6215-05-lucca",
+          "price": 2899.0,
+          "reference_price": 5999.0,
+          "source_type": "featured",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "retailer": "Golden Designs Direct",
+          "url": "https://goldendesigninc.com/products/new-2026-model-dynamic-lucca-2-person-low-emf-far-infrared-sauna-canadian-hemlock",
+          "price": 5999.0,
+          "reference_price": null,
+          "source_type": "manufacturer-direct",
+          "checked_at": "2026-12-07"
+        }
+      ],
+      "red_light": true,
+      "plug": "Standard 120V outlet",
+      "weight": "330 lbs",
+      "data_completeness": 79
+    },
+    {
+      "model_key": "dyn-6215-05-elite",
+      "brand": "Dynamic Saunas",
+      "model": "DYN-6215-05 Elite",
+      "title": "Dynamic Saunas DYN-6215-05 Elite Lucca 2 Person Ultra Low EMF Far Infrared Sauna",
+      "price": 3299.0,
+      "reference_price": 6999.0,
+      "inhouse_url": "https://inhousewellness.com/products/dynamic-saunas-dyn-6215-05-elite-lucca",
+      "image": "https://cdn.shopify.com/s/files/1/0672/9757/4979/files/DYN-6215-05_1_fe879d88-d3f6-414b-96f8-f801ccbbaf62.webp?v=1770885714",
+      "source_urls": [
+        "https://inhousewellness.com/products/dynamic-saunas-dyn-6215-05-elite-lucca",
+        "https://goldendesigninc.com/products/new-2026-model-dynamic-lucca-dyn-6215-05-elite-2-person-ultra-low-emf-far-ir-sauna",
+        "https://ampsrus.com/products/new-2026-model-dynamic-lucca-2-person-ultra-low-emf-far-ir-sauna-dyn-6215-05-elite-1",
+        "https://ampsrus.com/products/new-2026-model-dynamic-lucca-2-person-low-emf-far-ir-sauna-dyn-6215-05"
+      ],
+      "capacity": 2,
+      "type": "Infrared",
+      "placement": "Indoor",
+      "emf": "Ultra Low",
+      "spectrum": "Far Infrared",
+      "red_light": true,
+      "amperage": "15A",
+      "plug": "Standard 120V outlet",
+      "wood": "Canadian Hemlock",
+      "retailer_offers": [
+        {
+          "retailer": "InHouse Wellness",
+          "url": "https://inhousewellness.com/products/dynamic-saunas-dyn-6215-05-elite-lucca",
+          "price": 3299.0,
+          "reference_price": 6999.0,
+          "source_type": "featured",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "retailer": "Ampsrus",
+          "url": "https://ampsrus.com/products/new-2026-model-dynamic-lucca-2-person-low-emf-far-ir-sauna-dyn-6215-05",
+          "price": 5999.0,
+          "reference_price": null,
+          "source_type": "retailer",
+          "checked_at": "2026-12-07"
+        },
+        {
+          "retailer": "Golden Designs Direct",
+          "url": "https://goldendesigninc.com/products/new-2026-model-dynamic-lucca-dyn-6215-05-elite-2-person-ultra-low-emf-far-ir-sauna",
+          "price": 6999.0,
+          "reference_price": null,
+          "source_type": "manufacturer-direct",
+          "checked_at": "2026-12-07"
+        }
+      ],
+      "voltage": "120V",
+      "weight": "330 lbs",
       "data_completeness": 79
     },
     {
@@ -3161,7 +3315,7 @@
           "price": 2699.0,
           "reference_price": 4999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3169,7 +3323,7 @@
           "price": 4999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -3208,7 +3362,7 @@
           "price": 2899.0,
           "reference_price": 5999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -3216,7 +3370,7 @@
           "price": 4999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3224,7 +3378,7 @@
           "price": 5999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -3264,7 +3418,7 @@
           "price": 2699.0,
           "reference_price": 4999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -3272,7 +3426,7 @@
           "price": 4999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3280,7 +3434,7 @@
           "price": 4999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -3317,7 +3471,7 @@
           "price": 2999.0,
           "reference_price": 5999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3325,7 +3479,7 @@
           "price": 5999.0,
           "reference_price": 5999.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -3365,7 +3519,7 @@
           "price": 2299.0,
           "reference_price": 3999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -3373,7 +3527,7 @@
           "price": 3999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3381,7 +3535,7 @@
           "price": 4999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -3419,7 +3573,7 @@
           "price": 3299.0,
           "reference_price": 5999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -3427,7 +3581,7 @@
           "price": 6999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3435,7 +3589,7 @@
           "price": 5999.0,
           "reference_price": 5999.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -3474,7 +3628,7 @@
           "price": 3299.0,
           "reference_price": 6999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -3482,7 +3636,7 @@
           "price": 6999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3490,7 +3644,7 @@
           "price": 6999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -3528,7 +3682,7 @@
           "price": 2699.0,
           "reference_price": 5999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -3536,7 +3690,7 @@
           "price": 5999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3544,7 +3698,7 @@
           "price": 5999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -3580,7 +3734,7 @@
           "price": 3499.0,
           "reference_price": 6999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3588,7 +3742,7 @@
           "price": 6999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -3627,7 +3781,7 @@
           "price": 3299.0,
           "reference_price": 6999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -3635,7 +3789,7 @@
           "price": 6999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3643,7 +3797,7 @@
           "price": 7999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -3680,7 +3834,7 @@
           "price": 6499.0,
           "reference_price": 8999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -3688,7 +3842,7 @@
           "price": 9999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3696,7 +3850,7 @@
           "price": 8999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -3733,7 +3887,7 @@
           "price": 9999.0,
           "reference_price": 14999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -3741,7 +3895,7 @@
           "price": 14999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3749,7 +3903,7 @@
           "price": 14999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 64
@@ -3786,7 +3940,7 @@
           "price": 8999.0,
           "reference_price": 11700.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -3794,7 +3948,7 @@
           "price": 8999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3802,7 +3956,7 @@
           "price": 8999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -3839,7 +3993,7 @@
           "price": 6999.0,
           "reference_price": 7999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -3847,7 +4001,7 @@
           "price": 8999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3855,7 +4009,7 @@
           "price": 8999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -3895,7 +4049,7 @@
           "price": 5999.0,
           "reference_price": 7999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -3903,7 +4057,7 @@
           "price": 7999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3911,7 +4065,7 @@
           "price": 7999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Solaci Home",
@@ -3919,7 +4073,7 @@
           "price": 5999.0,
           "reference_price": 7999.0,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 85
@@ -3956,7 +4110,7 @@
           "price": 6999.0,
           "reference_price": 8999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -3964,7 +4118,7 @@
           "price": 8999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -3972,7 +4126,7 @@
           "price": 8999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 69
@@ -4009,7 +4163,7 @@
           "price": 8499.0,
           "reference_price": 9999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -4017,7 +4171,7 @@
           "price": 9999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -4025,7 +4179,7 @@
           "price": 9999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 77
@@ -4064,7 +4218,7 @@
           "price": 5999.0,
           "reference_price": 7999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -4072,7 +4226,7 @@
           "price": 7999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -4080,7 +4234,7 @@
           "price": 7999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Solaci Home",
@@ -4088,7 +4242,7 @@
           "price": 5999.0,
           "reference_price": 6865.0,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 85
@@ -4124,7 +4278,7 @@
           "price": 6999.0,
           "reference_price": 8999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -4132,7 +4286,7 @@
           "price": 8999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -4140,7 +4294,7 @@
           "price": 8999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 77
@@ -4175,7 +4329,7 @@
           "price": 8499.0,
           "reference_price": 9999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -4183,7 +4337,7 @@
           "price": 9999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -4191,7 +4345,7 @@
           "price": 9999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 69
@@ -4226,7 +4380,7 @@
           "price": 6999.0,
           "reference_price": 8999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -4234,7 +4388,7 @@
           "price": 8999.0,
           "reference_price": 8999.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 69
@@ -4270,7 +4424,7 @@
           "price": 7999.0,
           "reference_price": 9999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -4278,7 +4432,7 @@
           "price": 9999.0,
           "reference_price": 9999.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 64
@@ -4311,7 +4465,7 @@
           "price": 3999.0,
           "reference_price": 4999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 64
@@ -4344,7 +4498,7 @@
           "price": 5499.0,
           "reference_price": 7999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 64
@@ -4381,7 +4535,7 @@
           "price": 5999.0,
           "reference_price": 7999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -4389,7 +4543,7 @@
           "price": 8999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -4397,7 +4551,7 @@
           "price": 7999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 77
@@ -4434,7 +4588,7 @@
           "price": 6999.0,
           "reference_price": 8999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -4442,7 +4596,7 @@
           "price": 9999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -4450,7 +4604,7 @@
           "price": 8999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 77
@@ -4488,7 +4642,7 @@
           "price": 6999.0,
           "reference_price": 8999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -4496,7 +4650,7 @@
           "price": 9999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -4504,7 +4658,7 @@
           "price": 8999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -4542,7 +4696,7 @@
           "price": 7999.0,
           "reference_price": 9999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -4550,7 +4704,7 @@
           "price": 10999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -4558,7 +4712,7 @@
           "price": 9999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -4595,7 +4749,7 @@
           "price": 11999.0,
           "reference_price": 14999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -4603,7 +4757,7 @@
           "price": 16999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -4611,7 +4765,7 @@
           "price": 14999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 77
@@ -4647,7 +4801,7 @@
           "price": 13999.0,
           "reference_price": 16999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -4655,7 +4809,7 @@
           "price": 18999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -4663,7 +4817,7 @@
           "price": 16999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 69
@@ -4700,7 +4854,7 @@
           "price": 15999.0,
           "reference_price": 18999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -4708,7 +4862,7 @@
           "price": 20999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -4716,7 +4870,7 @@
           "price": 18999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 77
@@ -4754,7 +4908,7 @@
           "price": 14999.0,
           "reference_price": 18999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -4762,7 +4916,7 @@
           "price": 20999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -4770,7 +4924,7 @@
           "price": 18999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -4808,7 +4962,7 @@
           "price": 16999.0,
           "reference_price": 22999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -4816,7 +4970,7 @@
           "price": 24999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -4824,7 +4978,7 @@
           "price": 22999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -4858,7 +5012,7 @@
           "price": 7499.0,
           "reference_price": 9999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 64
@@ -4899,7 +5053,7 @@
           "price": 7999.0,
           "reference_price": 9999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -4907,7 +5061,7 @@
           "price": 10999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -4915,7 +5069,7 @@
           "price": 9999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Solaci Home",
@@ -4923,7 +5077,7 @@
           "price": 7999.0,
           "reference_price": 9999.0,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -4965,7 +5119,7 @@
           "price": 9999.0,
           "reference_price": 12999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -4973,7 +5127,7 @@
           "price": 14999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -4981,7 +5135,7 @@
           "price": 12999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Solaci Home",
@@ -4989,7 +5143,7 @@
           "price": 9999.0,
           "reference_price": 12999.0,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -5025,7 +5179,7 @@
           "price": 15999.0,
           "reference_price": 18999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -5033,7 +5187,7 @@
           "price": 20999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -5041,7 +5195,7 @@
           "price": 10999.0,
           "reference_price": 18999.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 77
@@ -5079,7 +5233,7 @@
           "price": 18999.0,
           "reference_price": 22999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -5087,7 +5241,7 @@
           "price": 22999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -5095,7 +5249,7 @@
           "price": 11999.0,
           "reference_price": 22999.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 64
@@ -5134,7 +5288,7 @@
           "price": 4999.0,
           "reference_price": 6999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -5142,7 +5296,7 @@
           "price": 7999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -5150,7 +5304,7 @@
           "price": 6999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 85
@@ -5191,7 +5345,7 @@
           "price": 5999.0,
           "reference_price": 7999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -5199,7 +5353,7 @@
           "price": 8999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -5207,7 +5361,7 @@
           "price": 7999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 85
@@ -5235,7 +5389,7 @@
           "price": 6700.0,
           "reference_price": 6700.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -5264,7 +5418,7 @@
           "price": 11300.0,
           "reference_price": 11300.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -5292,7 +5446,7 @@
           "price": 7400.0,
           "reference_price": 7400.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -5321,7 +5475,7 @@
           "price": 11495.0,
           "reference_price": 11495.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 36
@@ -5349,7 +5503,7 @@
           "price": 10500.0,
           "reference_price": 10500.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -5379,7 +5533,7 @@
           "price": 22200.0,
           "reference_price": 22200.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 43
@@ -5408,7 +5562,7 @@
           "price": 4500.0,
           "reference_price": 4500.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 36
@@ -5437,7 +5591,7 @@
           "price": 5600.0,
           "reference_price": 5600.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -5467,7 +5621,7 @@
           "price": 17866.67,
           "reference_price": null,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 46
@@ -5499,7 +5653,7 @@
           "price": 18666.67,
           "reference_price": null,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 62
@@ -5526,7 +5680,7 @@
           "price": 5939.0,
           "reference_price": 6599.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -5553,7 +5707,7 @@
           "price": 6929.0,
           "reference_price": 7699.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -5582,7 +5736,7 @@
           "price": 8099.0,
           "reference_price": 8999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -5621,7 +5775,7 @@
           "price": 2299.0,
           "reference_price": 3699.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -5629,7 +5783,7 @@
           "price": 5499.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -5637,7 +5791,7 @@
           "price": 3699.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -5674,7 +5828,7 @@
           "price": 2699.0,
           "reference_price": 4999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -5682,7 +5836,7 @@
           "price": 4999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -5721,7 +5875,7 @@
           "price": 2699.0,
           "reference_price": 4499.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -5729,7 +5883,7 @@
           "price": 4999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -5737,7 +5891,7 @@
           "price": 4499.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 86
@@ -5773,7 +5927,7 @@
           "price": 2699.0,
           "reference_price": 3999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -5781,7 +5935,7 @@
           "price": 3999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -5819,7 +5973,7 @@
           "price": 2899.0,
           "reference_price": 5999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -5827,7 +5981,7 @@
           "price": 4999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -5835,7 +5989,7 @@
           "price": 5999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -5872,7 +6026,7 @@
           "price": 2999.0,
           "reference_price": 4999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -5880,7 +6034,7 @@
           "price": 5999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -5888,7 +6042,7 @@
           "price": 4999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -5927,7 +6081,7 @@
           "price": 2699.0,
           "reference_price": 4499.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -5935,7 +6089,7 @@
           "price": 4999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -5943,7 +6097,7 @@
           "price": 4499.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -5981,7 +6135,7 @@
           "price": 3099.0,
           "reference_price": 5499.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -5989,7 +6143,7 @@
           "price": 6999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -5997,7 +6151,7 @@
           "price": 6499.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -6036,7 +6190,7 @@
           "price": 2999.0,
           "reference_price": 4999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -6044,7 +6198,7 @@
           "price": 5999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -6052,7 +6206,7 @@
           "price": 6999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -6090,7 +6244,7 @@
           "price": 4299.0,
           "reference_price": 6499.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -6147,7 +6301,7 @@
           "price": 3699.0,
           "reference_price": 5999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -6155,7 +6309,7 @@
           "price": 3699.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -6163,7 +6317,7 @@
           "price": 5999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -6199,7 +6353,7 @@
           "price": 4699.0,
           "reference_price": 6999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -6207,7 +6361,7 @@
           "price": 6999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -6243,7 +6397,7 @@
           "price": 3299.0,
           "reference_price": 5499.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -6251,7 +6405,7 @@
           "price": 6999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -6284,7 +6438,7 @@
           "price": 4499.0,
           "reference_price": 6999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 57
@@ -6328,7 +6482,7 @@
           "price": 3899.0,
           "reference_price": 6499.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -6336,7 +6490,7 @@
           "price": 3299.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -6344,7 +6498,7 @@
           "price": 6499.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -6381,7 +6535,7 @@
           "price": 4899.0,
           "reference_price": 7999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -6389,7 +6543,7 @@
           "price": 7999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -6423,7 +6577,7 @@
           "price": 3699.0,
           "reference_price": 5999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 64
@@ -6462,7 +6616,7 @@
           "price": 4699.0,
           "reference_price": 7999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -6470,7 +6624,7 @@
           "price": 6999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -6478,7 +6632,7 @@
           "price": 7999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -6515,7 +6669,7 @@
           "price": 5499.0,
           "reference_price": 8999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -6523,7 +6677,7 @@
           "price": 9999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -6531,7 +6685,7 @@
           "price": 8999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -6570,7 +6724,7 @@
           "price": 6999.0,
           "reference_price": 9100.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -6578,7 +6732,7 @@
           "price": 4499.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -6586,7 +6740,7 @@
           "price": 6999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -6624,7 +6778,7 @@
           "price": 4299.0,
           "reference_price": 6499.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -6632,7 +6786,7 @@
           "price": 6999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -6640,7 +6794,7 @@
           "price": 6499.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -6677,7 +6831,7 @@
           "price": 4899.0,
           "reference_price": 7999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -6685,7 +6839,7 @@
           "price": 8999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -6693,7 +6847,7 @@
           "price": 7999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -6731,7 +6885,7 @@
           "price": 5299.0,
           "reference_price": 8499.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -6739,7 +6893,7 @@
           "price": 9499.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -6747,7 +6901,7 @@
           "price": 8499.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -6787,7 +6941,7 @@
           "price": 2299.0,
           "reference_price": 3999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -6795,7 +6949,7 @@
           "price": 4499.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -6803,7 +6957,7 @@
           "price": 4499.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -6843,7 +6997,7 @@
           "price": 2899.0,
           "reference_price": 5999.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -6851,7 +7005,7 @@
           "price": 6999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -6859,7 +7013,7 @@
           "price": 6999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 79
@@ -6894,7 +7048,7 @@
           "price": 6999.0,
           "reference_price": 9100.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -6933,7 +7087,7 @@
           "price": 7999.0,
           "reference_price": 10400.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Ampsrus",
@@ -6941,7 +7095,7 @@
           "price": 7999.0,
           "reference_price": null,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Golden Designs Direct",
@@ -6949,7 +7103,7 @@
           "price": 7999.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -6959,7 +7113,7 @@
       "brand": "Redwood Outdoors",
       "model": "SN-ABU-H8K002F",
       "title": "Grove Outdoor Sauna - 8 Person",
-      "price": 11449.0,
+      "price": 10899.0,
       "reference_price": 11699.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0902/6260/2042/files/RedwoodOutdoors_ADA_Commercial_Outdoor_Sauna_Angle_View.jpg?v=1767914710",
@@ -6976,10 +7130,10 @@
         {
           "retailer": "Redwood Outdoors",
           "url": "https://www.redwoodoutdoors.com/products/grove-outdoor-sauna-8-person",
-          "price": 11449.0,
+          "price": 10899.0,
           "reference_price": 11699.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 46
@@ -7009,7 +7163,7 @@
           "price": 5299.0,
           "reference_price": 6299.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 46
@@ -7049,7 +7203,7 @@
       "brand": "Redwood Outdoors",
       "model": "SN-BNU-H6K001F",
       "title": "Horizon Outdoor Sauna - 6 Person w/ Porch",
-      "price": 7099.0,
+      "price": 6799.0,
       "reference_price": 7599.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0902/6260/2042/files/RedwoodOutdoors_Horizon_Outdoor_Sauna_Exterior_Angle_View.jpg?v=1784161140",
@@ -7065,10 +7219,10 @@
         {
           "retailer": "Redwood Outdoors",
           "url": "https://www.redwoodoutdoors.com/products/horizon-outdoor-sauna-6-person-porch",
-          "price": 7099.0,
+          "price": 6799.0,
           "reference_price": 7599.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -7078,7 +7232,7 @@
       "brand": "Redwood Outdoors",
       "model": "SN-BPU-H6K001F",
       "title": "Barrel Outdoor Sauna w/ Porch - 6 Person",
-      "price": 6499.0,
+      "price": 6199.0,
       "reference_price": 6999.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0902/6260/2042/files/RedwoodOutdoors_6_Person_Barrel_Outdoor_Sauna_With_Porch_Angle_View.jpg?v=1784159597",
@@ -7095,10 +7249,10 @@
         {
           "retailer": "Redwood Outdoors",
           "url": "https://www.redwoodoutdoors.com/products/barrel-sauna-porch-6-person",
-          "price": 6499.0,
+          "price": 6199.0,
           "reference_price": 6999.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 46
@@ -7137,7 +7291,7 @@
       "brand": "Redwood Outdoors",
       "model": "SN-BWU-H6K001F",
       "title": "Vista Outdoor Sauna - 6 Person",
-      "price": 6649.0,
+      "price": 6099.0,
       "reference_price": 6899.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0902/6260/2042/files/RedwoodOutdoors_Vista_Outdoor_Sauna_Rear_KIP_View.jpg?v=1784160724",
@@ -7153,10 +7307,10 @@
         {
           "retailer": "Redwood Outdoors",
           "url": "https://www.redwoodoutdoors.com/products/vista-outdoor-sauna-6-person",
-          "price": 6649.0,
+          "price": 6099.0,
           "reference_price": 6899.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -7224,7 +7378,7 @@
       "brand": "Redwood Outdoors",
       "model": "SN-CBU-H3K003F",
       "title": "Cove Outdoor Sauna - 3 Person",
-      "price": 6099.0,
+      "price": 5899.0,
       "reference_price": 6699.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0902/6260/2042/files/RedwoodOutdoors_Cove_Outdoor_Sauna_Angle_View.jpg?v=1769211883",
@@ -7240,10 +7394,10 @@
         {
           "retailer": "Redwood Outdoors",
           "url": "https://www.redwoodoutdoors.com/products/3-person-cove-sauna",
-          "price": 6099.0,
+          "price": 5899.0,
           "reference_price": 6699.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -7272,7 +7426,7 @@
           "price": 6299.0,
           "reference_price": 7299.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -7282,7 +7436,7 @@
       "brand": "Redwood Outdoors",
       "model": "SN-CBU-H8K003F",
       "title": "Garden Outdoor Sauna - 8 Person",
-      "price": 8449.0,
+      "price": 7899.0,
       "reference_price": 8699.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0902/6260/2042/files/RedwoodOutdoors_Garden_Outdoor_Sauna_Angle_View.jpg?v=1772676710",
@@ -7299,10 +7453,10 @@
         {
           "retailer": "Redwood Outdoors",
           "url": "https://www.redwoodoutdoors.com/products/garden-outdoor-sauna-8-person",
-          "price": 8449.0,
+          "price": 7899.0,
           "reference_price": 8699.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 46
@@ -7312,7 +7466,7 @@
       "brand": "Redwood Outdoors",
       "model": "SN-EBU-H6K002F",
       "title": "Extra-Wide Outdoor Barrel Sauna - 6 Person",
-      "price": 7799.0,
+      "price": 7499.0,
       "reference_price": 8299.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0902/6260/2042/files/RedwoodOutdoors_Extra-Wide_Barrel_Outdoor_Sauna_Angle_View.jpg?v=1777938911",
@@ -7329,10 +7483,10 @@
         {
           "retailer": "Redwood Outdoors",
           "url": "https://www.redwoodoutdoors.com/products/extra-wide-barrel-sauna-6-person",
-          "price": 7799.0,
+          "price": 7499.0,
           "reference_price": 8299.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 46
@@ -7342,7 +7496,7 @@
       "brand": "Redwood Outdoors",
       "model": "SN-EPU-H6K001F",
       "title": "Extra-Wide Outdoor Barrel Sauna w/ Porch - 6 Person",
-      "price": 8249.0,
+      "price": 7699.0,
       "reference_price": 8499.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0902/6260/2042/files/RedwoodOutdoors_6_Person_Barrel_Outdoor_Sauna_Extra-Wide_With_Porch_Angle_View.jpg?v=1767904972",
@@ -7359,10 +7513,10 @@
         {
           "retailer": "Redwood Outdoors",
           "url": "https://www.redwoodoutdoors.com/products/extra-wide-barrel-sauna-with-porch-6-person",
-          "price": 8249.0,
+          "price": 7699.0,
           "reference_price": 8499.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 46
@@ -7372,7 +7526,7 @@
       "brand": "Redwood Outdoors",
       "model": "SN-IBU-H2K001F",
       "title": "Alcove Indoor Sauna - 2 Person",
-      "price": 4049.0,
+      "price": 3499.0,
       "reference_price": 4299.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0902/6260/2042/files/DSC02535.jpg?v=1785952284",
@@ -7389,10 +7543,10 @@
         {
           "retailer": "Redwood Outdoors",
           "url": "https://www.redwoodoutdoors.com/products/alcove-indoor-sauna-2-person",
-          "price": 4049.0,
+          "price": 3499.0,
           "reference_price": 4299.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 46
@@ -7402,7 +7556,7 @@
       "brand": "Redwood Outdoors",
       "model": "SN-IBU-H3K002F",
       "title": "Haven Indoor Sauna - 3 Person",
-      "price": 4749.0,
+      "price": 4199.0,
       "reference_price": 4999.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0902/6260/2042/files/RedwoodOutdoors_Haven_Indoor_Sauna_Exterior_Front_Angle_View_02.jpg?v=1778703037",
@@ -7418,10 +7572,10 @@
         {
           "retailer": "Redwood Outdoors",
           "url": "https://www.redwoodoutdoors.com/products/haven-indoor-sauna-3-person",
-          "price": 4749.0,
+          "price": 4199.0,
           "reference_price": 4999.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -7461,7 +7615,7 @@
       "brand": "Redwood Outdoors",
       "model": "SN-IBU-H4K002F",
       "title": "Retreat Indoor Sauna - 4 Person",
-      "price": 4999.0,
+      "price": 4699.0,
       "reference_price": 5499.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0902/6260/2042/files/RedwoodOutdoors_Retreat_002_Indoor_Sauna_Exterior_Front_Angled_View.jpg?v=1778727019",
@@ -7475,10 +7629,10 @@
         {
           "retailer": "Redwood Outdoors",
           "url": "https://www.redwoodoutdoors.com/products/retreat-indoor-sauna-4-person",
-          "price": 4999.0,
+          "price": 4699.0,
           "reference_price": 5499.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -7507,7 +7661,7 @@
           "price": 4899.0,
           "reference_price": 5899.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -7517,7 +7671,7 @@
       "brand": "Redwood Outdoors",
       "model": "SN-QBU-H6K002F",
       "title": "Summit Outdoor Sauna - 6 Person",
-      "price": 7749.0,
+      "price": 7199.0,
       "reference_price": 7999.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0902/6260/2042/files/RedwoodOutdoors_Summit_Outdoor_Sauna_Exterior_Front_Angled_View.jpg?v=1769213091",
@@ -7534,10 +7688,10 @@
         {
           "retailer": "Redwood Outdoors",
           "url": "https://www.redwoodoutdoors.com/products/summit-outdoor-sauna-6-person",
-          "price": 7749.0,
+          "price": 7199.0,
           "reference_price": 7999.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 46
@@ -7565,7 +7719,7 @@
           "price": 49900.0,
           "reference_price": 68000.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -7593,7 +7747,7 @@
           "price": 36900.0,
           "reference_price": 44000.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -7603,7 +7757,7 @@
       "brand": "Salus Saunas",
       "model": "BDL-SAN04M010-PLU-M03",
       "title": "Uplift Infrared Sauna + Dynamic Cold Plunge Bundle",
-      "price": 11890.0,
+      "price": 12995.0,
       "reference_price": 13990.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/hf_20261110_171431_439b1aba-86a9-44c7-bd9b-8fccfc5ba4a0.png?v=1794330961",
@@ -7620,10 +7774,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/uplift-infrared-sauna-dynamic-cold-plunge-bundle",
-          "price": 11890.0,
+          "price": 12995.0,
           "reference_price": 13990.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 43
@@ -7633,7 +7787,7 @@
       "brand": "Salus Saunas",
       "model": "BDL-SAN06M001-PLU-M03",
       "title": "Renew Hybrid Sauna + Dynamic Cold Plunge Bundle",
-      "price": 20744.0,
+      "price": 22449.0,
       "reference_price": 24144.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/hf_20261110_171429_5e7d1e06-acf0-4f7b-8468-9756c558ab5a.png?v=1794330963",
@@ -7648,10 +7802,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/renew-hybrid-sauna-dynamic-cold-plunge-bundle",
-          "price": 20744.0,
+          "price": 22449.0,
           "reference_price": 24144.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 24
@@ -7661,7 +7815,7 @@
       "brand": "Salus Saunas",
       "model": "SAN-TUSC2-01",
       "title": "Tuscany II Traditional Outdoor Luxury Sauna - 5 Person",
-      "price": 17495.0,
+      "price": 19995.0,
       "reference_price": 19995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/238_549caf7f-bacd-4a88-b807-68837c146d75.png?v=1781108995",
@@ -7675,10 +7829,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/tuscany-ii-traditional-outdoor-luxury-sauna-5-person",
-          "price": 17495.0,
+          "price": 19995.0,
           "reference_price": 19995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -7688,7 +7842,7 @@
       "brand": "Salus Saunas",
       "model": "SAN01M001",
       "title": "Nordic II Traditional Outdoor Barrel Sauna - 3 Person",
-      "price": 8170.0,
+      "price": 7995.0,
       "reference_price": 8995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/23.png?v=1773943883",
@@ -7702,10 +7856,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/nordic-ii-3-person-barrel-sauna",
-          "price": 8170.0,
+          "price": 7995.0,
           "reference_price": 8995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 69,
@@ -7721,7 +7875,7 @@
       "brand": "Salus Saunas",
       "model": "SAN01M001F",
       "title": "Nordic II Front Glass Traditional Outdoor Barrel Sauna - 3 Person",
-      "price": 8995.0,
+      "price": 8695.0,
       "reference_price": 9995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Nordic_II_Front_Glass_Front.png?v=1743525262",
@@ -7735,10 +7889,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/nordic-front-glass-2-3-person-barrel-sauna",
-          "price": 8995.0,
+          "price": 8695.0,
           "reference_price": 9995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -7748,7 +7902,7 @@
       "brand": "Salus Saunas",
       "model": "SAN01M002",
       "title": "Nordic King Traditional Outdoor Barrel Sauna - 4 Person",
-      "price": 9495.0,
+      "price": 9195.0,
       "reference_price": 10495.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/30_e5130aad-6455-4f3e-8a78-9347bfa82f0f.png?v=1773943882",
@@ -7762,10 +7916,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/nordic-king",
-          "price": 9495.0,
+          "price": 9195.0,
           "reference_price": 10495.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -7775,7 +7929,7 @@
       "brand": "Salus Saunas",
       "model": "SAN01M002F",
       "title": "Nordic King Front Glass Traditional Outdoor Barrel Sauna - 4 Person",
-      "price": 10995.0,
+      "price": 11995.0,
       "reference_price": 11995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Nordic_King_FG_HW_Front_2.png?v=1764862788",
@@ -7789,10 +7943,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/nordic-king-front-glass",
-          "price": 10995.0,
+          "price": 11995.0,
           "reference_price": 11995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -7802,7 +7956,7 @@
       "brand": "Salus Saunas",
       "model": "SAN01M003",
       "title": "Grand Nordic Traditional Outdoor Barrel Sauna - 6 Person",
-      "price": 11995.0,
+      "price": 13995.0,
       "reference_price": 13995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/SaunaImages-NEW_3_a47a8eb0-0e95-4508-bd74-2bd3e0fcb9bf.png?v=1774460516",
@@ -7816,10 +7970,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/grand-nordic",
-          "price": 11995.0,
+          "price": 13995.0,
           "reference_price": 13995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -7829,7 +7983,7 @@
       "brand": "Salus Saunas",
       "model": "SAN01M003F",
       "title": "Grand Nordic Front Glass Traditional Outdoor Barrel Sauna - 6 Person",
-      "price": 12995.0,
+      "price": 12495.0,
       "reference_price": 14995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Grand_Nordi_Front_Glass_Front.png?v=1743529265",
@@ -7843,10 +7997,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/grand-nordic-front-glass",
-          "price": 12995.0,
+          "price": 12495.0,
           "reference_price": 14995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -7856,7 +8010,7 @@
       "brand": "Salus Saunas",
       "model": "SAN01M005",
       "title": "Stellar Traditional Outdoor Barrel Sauna - 6 Person",
-      "price": 17195.0,
+      "price": 15795.0,
       "reference_price": 20195.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/241003_Stellar_Perspective_Revise.png?v=1727975760",
@@ -7870,10 +8024,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/stellar-8-person-barrel-sauna-1",
-          "price": 17195.0,
+          "price": 15795.0,
           "reference_price": 20195.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -7883,7 +8037,7 @@
       "brand": "Salus Saunas",
       "model": "SAN01M005R",
       "title": "Stellar With Relax Room Traditional Outdoor Barrel Sauna - 6 Person",
-      "price": 17995.0,
+      "price": 15195.0,
       "reference_price": 20695.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/241003_Stellar_With_Relax_Room_Perspective_Revise.png?v=1727975869",
@@ -7897,10 +8051,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/stellar-w-relax-room",
-          "price": 17995.0,
+          "price": 15195.0,
           "reference_price": 20695.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -7910,7 +8064,7 @@
       "brand": "Salus Saunas",
       "model": "SAN01M008",
       "title": "Horizon Traditional Outdoor Barrel Sauna - 6 Person",
-      "price": 13695.0,
+      "price": 11995.0,
       "reference_price": 14995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/SaunaImages-NEW_8_e64a6fde-aa75-4934-92da-ca29041b573e.png?v=1775304063",
@@ -7924,10 +8078,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/horizon-6-person-barrel-sauna",
-          "price": 13695.0,
+          "price": 11995.0,
           "reference_price": 14995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -7937,7 +8091,7 @@
       "brand": "Salus Saunas",
       "model": "SAN02M001",
       "title": "Ally Traditional Indoor Sauna - 2 Person",
-      "price": 6395.0,
+      "price": 6995.0,
       "reference_price": 6995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/SaunaImages-NEW_8.png?v=1774469857",
@@ -7951,10 +8105,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/ally-2-person-traditional-indoor-sauna",
-          "price": 6395.0,
+          "price": 6995.0,
           "reference_price": 6995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 69,
@@ -7970,7 +8124,7 @@
       "brand": "Salus Saunas",
       "model": "SAN02M002",
       "title": "Ally King Traditional Indoor Sauna - 3 Person",
-      "price": 7395.0,
+      "price": 7995.0,
       "reference_price": 7995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/SaunaImages-NEW_5_607926d1-5aa2-4f9d-a96c-528df05f26f4.png?v=1774468321",
@@ -7984,10 +8138,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/ally-king-3-person-traditional-indoor-sauna",
-          "price": 7395.0,
+          "price": 7995.0,
           "reference_price": 7995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -7997,7 +8151,7 @@
       "brand": "Salus Saunas",
       "model": "SAN02M003",
       "title": "Grand Ally Traditional Indoor Sauna - 6 Person",
-      "price": 8299.0,
+      "price": 8899.0,
       "reference_price": 8899.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/SaunaImages-NEW_6_dc10b305-1a7b-4377-bc92-41e05470ca9d.png?v=1774468394",
@@ -8011,10 +8165,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/grand-ally-6-person-traditional-indoor-sauna",
-          "price": 8299.0,
+          "price": 8899.0,
           "reference_price": 8899.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -8024,7 +8178,7 @@
       "brand": "Salus Saunas",
       "model": "SAN02M004",
       "title": "Heavenly Traditional Indoor Sauna - 2 Person",
-      "price": 6245.0,
+      "price": 6995.0,
       "reference_price": 6995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Heavenly.png?v=1764963101",
@@ -8039,10 +8193,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/heavenly-2-person-traditional-indoor-sauna",
-          "price": 6245.0,
+          "price": 6995.0,
           "reference_price": 6995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -8052,7 +8206,7 @@
       "brand": "Salus Saunas",
       "model": "SAN02M005",
       "title": "Fierce Traditional Indoor Sauna - 3 Person",
-      "price": 7395.0,
+      "price": 7995.0,
       "reference_price": 7995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Fierce.png?v=1764963138",
@@ -8067,10 +8221,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/fierce-3-person-traditional-indoor-sauna",
-          "price": 7395.0,
+          "price": 7995.0,
           "reference_price": 7995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -8080,7 +8234,7 @@
       "brand": "Salus Saunas",
       "model": "SAN02M006",
       "title": "Charisma Traditional Indoor Sauna - 6 Person",
-      "price": 8399.0,
+      "price": 8999.0,
       "reference_price": 8999.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Charisma_7a376ffd-2486-442d-892e-a15662e8bc64.png?v=1764963166",
@@ -8095,10 +8249,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/charisma-6-person-traditional-indoor-sauna",
-          "price": 8399.0,
+          "price": 8999.0,
           "reference_price": 8999.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -8108,7 +8262,7 @@
       "brand": "Salus Saunas",
       "model": "SAN02M013",
       "title": "Renew II Traditional Indoor/Outdoor Sauna - 2 Person",
-      "price": 10349.0,
+      "price": 10649.0,
       "reference_price": 12649.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Renew_II.png?v=1769924892",
@@ -8122,10 +8276,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/renew-ii-traditional-indoor-sauna-2-person",
-          "price": 10349.0,
+          "price": 10649.0,
           "reference_price": 12649.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -8162,7 +8316,7 @@
       "brand": "Salus Saunas",
       "model": "SAN02M015",
       "title": "Restore Traditional Indoor Sauna - 6 Person",
-      "price": 7995.0,
+      "price": 8995.0,
       "reference_price": 8995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Restore.png?v=1764963238",
@@ -8176,10 +8330,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/restore-traditional-indoor-sauna-6-person",
-          "price": 7995.0,
+          "price": 8995.0,
           "reference_price": 8995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -8189,7 +8343,7 @@
       "brand": "Salus Saunas",
       "model": "SAN02M016",
       "title": "Revive II Traditional Indoor/Outdoor Sauna - 3 Person",
-      "price": 10949.0,
+      "price": 11949.0,
       "reference_price": 14449.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Revive_II.png?v=1764963293",
@@ -8203,10 +8357,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/revive-ii-traditional-indoor-sauna-3-person",
-          "price": 10949.0,
+          "price": 11949.0,
           "reference_price": 14449.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -8216,7 +8370,7 @@
       "brand": "Salus Saunas",
       "model": "SAN02M017",
       "title": "Aspire II Traditional Indoor/Outdoor Sauna - 6 Person",
-      "price": 12499.0,
+      "price": 13499.0,
       "reference_price": 16499.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Aspire_II.png?v=1764963332",
@@ -8230,10 +8384,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/aspire-ii-traditional-indoor-sauna-6-person",
-          "price": 12499.0,
+          "price": 13499.0,
           "reference_price": 16499.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -8271,7 +8425,7 @@
       "brand": "Salus Saunas",
       "model": "SAN03M002",
       "title": "Laurel Far Infrared Indoor Sauna - 1 Person",
-      "price": 3195.0,
+      "price": 4995.0,
       "reference_price": 4995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/87_d130b842-542e-46f2-852a-efbfc635bf82.png?v=1774551242",
@@ -8286,10 +8440,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/laurel-1-person-infrared-sauna",
-          "price": 3195.0,
+          "price": 4995.0,
           "reference_price": 4995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -8299,7 +8453,7 @@
       "brand": "Salus Saunas",
       "model": "SAN03M005",
       "title": "Laurel King Far Infrared Indoor Sauna - 2 Person",
-      "price": 3495.0,
+      "price": 5995.0,
       "reference_price": 5995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/SaunaImages-NEW_14.png?v=1775312963",
@@ -8314,10 +8468,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/laurel-king-2-person-infrared-sauna",
-          "price": 3495.0,
+          "price": 5995.0,
           "reference_price": 5995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -8355,7 +8509,7 @@
       "brand": "Salus Saunas",
       "model": "SAN03M008",
       "title": "Grand Laurel Far Infrared Indoor Sauna - 3 Person",
-      "price": 4195.0,
+      "price": 6995.0,
       "reference_price": 6995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/99_2d15a4a7-2ae7-4f69-97fa-96fe412d7f50.png?v=1774551250",
@@ -8370,10 +8524,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/grand-laurel-3-person-infrared-sauna",
-          "price": 4195.0,
+          "price": 6995.0,
           "reference_price": 6995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -8407,11 +8561,39 @@
       "data_completeness": 29
     },
     {
+      "model_key": "san03m011-mn",
+      "brand": "Salus Saunas",
+      "model": "SAN03M011-MN",
+      "title": "Elite Far Infrared Indoor Sauna - 6 Person",
+      "price": 7995.0,
+      "reference_price": null,
+      "inhouse_url": null,
+      "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Elite_b03eb14c-87b4-4dc2-84fb-1e41c73a8b7d.png?v=1771522705",
+      "source_urls": [
+        "https://www.salussaunas.com/products/elite-6-person-infrared-sauna"
+      ],
+      "capacity": 6,
+      "type": "Infrared",
+      "placement": "Indoor",
+      "spectrum": "Far Infrared",
+      "retailer_offers": [
+        {
+          "retailer": "Salus Saunas",
+          "url": "https://www.salussaunas.com/products/elite-6-person-infrared-sauna",
+          "price": 7995.0,
+          "reference_price": null,
+          "source_type": "manufacturer-direct",
+          "checked_at": "2026-12-07"
+        }
+      ],
+      "data_completeness": 29
+    },
+    {
       "model_key": "san03m012",
       "brand": "Salus Saunas",
       "model": "SAN03M012",
       "title": "Majestic Far Infrared Indoor Sauna - 8 Person",
-      "price": 9295.0,
+      "price": 9995.0,
       "reference_price": 9995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Sauna_PNGs_3.png?v=1725307938",
@@ -8426,10 +8608,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/majestic-8-person-hot-yoga-infrared-sauna",
-          "price": 9295.0,
+          "price": 9995.0,
           "reference_price": 9995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -8457,7 +8639,7 @@
           "price": 3795.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -8467,7 +8649,7 @@
       "brand": "Salus Saunas",
       "model": "SAN03M015",
       "title": "Prana Far Infrared Indoor Sauna - 2 Person",
-      "price": 2645.0,
+      "price": 2995.0,
       "reference_price": 2995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Prana.png?v=1779902770",
@@ -8482,10 +8664,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/prana-1-2-person-compact-infrared-sauna",
-          "price": 2645.0,
+          "price": 2995.0,
           "reference_price": 2995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -8495,7 +8677,7 @@
       "brand": "Salus Saunas",
       "model": "SAN03M016",
       "title": "Novalis Far Infrared Indoor Sauna - 2 Person",
-      "price": 2995.0,
+      "price": 3195.0,
       "reference_price": 3195.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Novalis.png?v=1779902185",
@@ -8510,10 +8692,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/novalis-2-person-ultra-low-emf-infrared-sauna",
-          "price": 2995.0,
+          "price": 3195.0,
           "reference_price": 3195.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -8523,7 +8705,7 @@
       "brand": "Salus Saunas",
       "model": "SAN03M017",
       "title": "Luxen Far Infrared Indoor Sauna - 4 Person",
-      "price": 4195.0,
+      "price": 4695.0,
       "reference_price": 4695.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Luxen_5d64d902-e727-4753-8870-cce9e7eec1d7.png?v=1779900122",
@@ -8538,10 +8720,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/luxen-4-person-near-zero-emf-infrared-sauna",
-          "price": 4195.0,
+          "price": 4695.0,
           "reference_price": 4695.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -8551,7 +8733,7 @@
       "brand": "Salus Saunas",
       "model": "SAN04M002",
       "title": "Element Full Spectrum Infrared Indoor Sauna - 2 Person",
-      "price": 3795.0,
+      "price": 4995.0,
       "reference_price": 4995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/SaunaImages-NEW_2_deebea74-9eb5-41cd-aa89-76c5ae43c4bd.png?v=1775842593",
@@ -8566,10 +8748,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/element-2-person-full-spectrum-infrared-sauna",
-          "price": 3795.0,
+          "price": 4995.0,
           "reference_price": 4995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -8579,7 +8761,7 @@
       "brand": "Salus Saunas",
       "model": "SAN04M003",
       "title": "Element King Full Spectrum Infrared Indoor Sauna - 3 Person",
-      "price": 4595.0,
+      "price": 5895.0,
       "reference_price": 5895.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/SaunaImages-NEW_13.png?v=1775312836",
@@ -8594,10 +8776,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/element-king-3-person-full-spectrum-infrared-sauna",
-          "price": 4595.0,
+          "price": 5895.0,
           "reference_price": 5895.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -8607,7 +8789,7 @@
       "brand": "Salus Saunas",
       "model": "SAN04M005",
       "title": "Grand Element Full Spectrum Infrared Indoor Sauna - 4 Person",
-      "price": 5345.0,
+      "price": 6895.0,
       "reference_price": 6895.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/SaunaImages-NEW_6ca984eb-9022-4485-8f85-cedd2f89589b.png?v=1775313643",
@@ -8622,10 +8804,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/grand-element-person-full-spectrum-infrared-sauna",
-          "price": 5345.0,
+          "price": 6895.0,
           "reference_price": 6895.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -8635,7 +8817,7 @@
       "brand": "Salus Saunas",
       "model": "SAN04M006",
       "title": "Ascend Full Spectrum Infrared Indoor Sauna - 2 Person",
-      "price": 3945.0,
+      "price": 4295.0,
       "reference_price": 5295.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Ascend.png?v=1769924176",
@@ -8650,10 +8832,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/ascend",
-          "price": 3945.0,
+          "price": 4295.0,
           "reference_price": 5295.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -8681,7 +8863,7 @@
           "price": 4595.0,
           "reference_price": 5995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -8691,7 +8873,7 @@
       "brand": "Salus Saunas",
       "model": "SAN04M009",
       "title": "Reprieve Full Spectrum Infrared Indoor Sauna - 2 Person",
-      "price": 4095.0,
+      "price": 4995.0,
       "reference_price": 4995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Reprieve.png?v=1764887447",
@@ -8706,10 +8888,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/reprieve-full-spectrum-infrared-indoor-sauna",
-          "price": 4095.0,
+          "price": 4995.0,
           "reference_price": 4995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -8719,7 +8901,7 @@
       "brand": "Salus Saunas",
       "model": "SAN04M010",
       "title": "Uplift Full Spectrum Infrared Indoor Sauna - 3 Person",
-      "price": 4495.0,
+      "price": 5495.0,
       "reference_price": 5495.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Uplift_e9418b4b-c92d-4e91-ab69-aa145322ad1b.png?v=1771521859",
@@ -8734,10 +8916,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/uplift-full-spectrum-infrared-indoor-sauna",
-          "price": 4495.0,
+          "price": 5495.0,
           "reference_price": 5495.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 29
@@ -8747,7 +8929,7 @@
       "brand": "Salus Saunas",
       "model": "SAN04M014",
       "title": "Grand Retreat Full Spectrum Infrared Indoor Sauna - 6 Person",
-      "price": 6899.0,
+      "price": 7499.0,
       "reference_price": 7499.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/SaunaImages-NEW_14_4aa7982c-0ec1-4e2d-be56-7e6b9e7aa28f.png?v=1783443244",
@@ -8765,10 +8947,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/grand-retreat-full-spectrum-infrared-indoor-sauna-6-person",
-          "price": 6899.0,
+          "price": 7499.0,
           "reference_price": 7499.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 50
@@ -8778,7 +8960,7 @@
       "brand": "Salus Saunas",
       "model": "SAN05M001",
       "title": "Serenity Hybrid Indoor Sauna - 3 Person",
-      "price": 7795.0,
+      "price": 8995.0,
       "reference_price": 8995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/SaunaPNGs_30_f6f1e7d8-4c1a-4edf-87d4-7f995859e3eb.png?v=1737745015",
@@ -8792,10 +8974,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/serenity-hybrid",
-          "price": 7795.0,
+          "price": 8995.0,
           "reference_price": 8995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -8805,7 +8987,7 @@
       "brand": "Salus Saunas",
       "model": "SAN05M002",
       "title": "Harmony Hybrid Indoor Sauna - 6 Person",
-      "price": 10195.0,
+      "price": 10995.0,
       "reference_price": 10995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/SaunaPNGs_31.png?v=1737745127",
@@ -8819,10 +9001,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/harmony-hybrid",
-          "price": 10195.0,
+          "price": 10995.0,
           "reference_price": 10995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -8832,7 +9014,7 @@
       "brand": "Salus Saunas",
       "model": "SAN06M001",
       "title": "Renew Hybrid Outdoor Sauna - 2 Person",
-      "price": 13349.0,
+      "price": 15649.0,
       "reference_price": 15649.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/87.png?v=1774470477",
@@ -8846,10 +9028,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/renew",
-          "price": 13349.0,
+          "price": 15649.0,
           "reference_price": 15649.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 69,
@@ -8868,7 +9050,7 @@
       "brand": "Salus Saunas",
       "model": "SAN06M003",
       "title": "Renew King Hybrid Outdoor Sauna - 3 Person",
-      "price": 14999.0,
+      "price": 17799.0,
       "reference_price": 17799.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/95.png?v=1774470474",
@@ -8882,10 +9064,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/renew-king",
-          "price": 14999.0,
+          "price": 17799.0,
           "reference_price": 17799.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -8895,7 +9077,7 @@
       "brand": "Salus Saunas",
       "model": "SAN06M004",
       "title": "Grand Renew Hybrid Outdoor Sauna - 6 Person",
-      "price": 16899.0,
+      "price": 19899.0,
       "reference_price": 19899.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/103.png?v=1774470471",
@@ -8909,10 +9091,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/grand-renew",
-          "price": 16899.0,
+          "price": 19899.0,
           "reference_price": 19899.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -8940,7 +9122,7 @@
           "price": 16549.0,
           "reference_price": 19949.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 24
@@ -8967,7 +9149,7 @@
           "price": 12945.0,
           "reference_price": 15445.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -9004,7 +9186,7 @@
       "brand": "Salus Saunas",
       "model": "SAN07M003",
       "title": "Vienna Single Traditional Outdoor Luxury Sauna - 8 Person",
-      "price": 20495.0,
+      "price": 19995.0,
       "reference_price": 22995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/FrontView_2.png?v=1736970556",
@@ -9019,10 +9201,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/vienna_single",
-          "price": 20495.0,
+          "price": 19995.0,
           "reference_price": 22995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -9032,7 +9214,7 @@
       "brand": "Salus Saunas",
       "model": "SAN07M004",
       "title": "Santorini Double Traditional Outdoor Luxury Sauna - 5 Person",
-      "price": 19995.0,
+      "price": 17895.0,
       "reference_price": 21995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/1.RoundCube3DSaunasell_noback_15.12.22.png?v=1718284651",
@@ -9047,10 +9229,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/santorini_double",
-          "price": 19995.0,
+          "price": 17895.0,
           "reference_price": 21995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -9060,7 +9242,7 @@
       "brand": "Salus Saunas",
       "model": "SAN07M005",
       "title": "Flora Traditional Outdoor Luxury Sauna - 3 Person",
-      "price": 14595.0,
+      "price": 13795.0,
       "reference_price": 15995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/Fortuna_1.png?v=1769924989",
@@ -9074,10 +9256,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/flora",
-          "price": 14595.0,
+          "price": 13795.0,
           "reference_price": 15995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -9087,7 +9269,7 @@
       "brand": "Salus Saunas",
       "model": "SAN08M001-2",
       "title": "Monarch II Traditional Outdoor Sauna - 3 Person",
-      "price": 9295.0,
+      "price": 10495.0,
       "reference_price": 10495.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/13_2ce93a1b-080d-4ba0-906d-f6fe779346b1.png?v=1780585389",
@@ -9101,10 +9283,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/monarch-ii",
-          "price": 9295.0,
+          "price": 10495.0,
           "reference_price": 10495.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 69,
@@ -9147,7 +9329,7 @@
       "brand": "Salus Saunas",
       "model": "SAN08M002-2",
       "title": "Monarch King II Traditional Outdoor Sauna - 4 Person",
-      "price": 11795.0,
+      "price": 12995.0,
       "reference_price": 12995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/SaunaImages-NEW_15_2f6c10c8-274b-46b7-8562-6c19f630cf08.png?v=1790693922",
@@ -9161,10 +9343,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/monarch-king-ii-traditional-outdoor-sauna-4-person",
-          "price": 11795.0,
+          "price": 12995.0,
           "reference_price": 12995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -9174,7 +9356,7 @@
       "brand": "Salus Saunas",
       "model": "SAN08M003-2",
       "title": "Grand Monarch II Traditional Outdoor Sauna - 6 Person",
-      "price": 14495.0,
+      "price": 15995.0,
       "reference_price": 15995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/SaunaImages-NEW_69550623-e1fd-4e5e-bde3-425e96012421.png?v=1775673957",
@@ -9188,10 +9370,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/grand_monarch",
-          "price": 14495.0,
+          "price": 15995.0,
           "reference_price": 15995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -9201,7 +9383,7 @@
       "brand": "Salus Saunas",
       "model": "SAN08M007",
       "title": "Governor Traditional Outdoor Sauna - 3 Person",
-      "price": 7795.0,
+      "price": 7995.0,
       "reference_price": 8995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/SaunaImages-NEW_2_d37f8d1d-65ee-4ac6-90ff-601e6736a4a7.png?v=1775733877",
@@ -9215,10 +9397,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/governor",
-          "price": 7795.0,
+          "price": 7995.0,
           "reference_price": 8995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -9228,7 +9410,7 @@
       "brand": "Salus Saunas",
       "model": "SAN08M007F",
       "title": "Governor Front Glass Traditional Outdoor Sauna - 3 Person",
-      "price": 8845.0,
+      "price": 8995.0,
       "reference_price": 9995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/GovFGNew-Front.png?v=1751039819",
@@ -9242,10 +9424,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/governor-front-glass-traditional-outdoor-3-person-sauna",
-          "price": 8845.0,
+          "price": 8995.0,
           "reference_price": 9995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -9255,7 +9437,7 @@
       "brand": "Salus Saunas",
       "model": "SAN08M008",
       "title": "Governor King Traditional Outdoor Sauna - 4 Person",
-      "price": 9345.0,
+      "price": 9495.0,
       "reference_price": 10495.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/SaunaImages-NEW_3_690194fc-a316-4a81-8af9-3869e4e30a18.png?v=1775736081",
@@ -9269,10 +9451,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/governor-king",
-          "price": 9345.0,
+          "price": 9495.0,
           "reference_price": 10495.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -9282,7 +9464,7 @@
       "brand": "Salus Saunas",
       "model": "SAN08M008F",
       "title": "Governor King Front Glass Traditional Outdoor Sauna - 4 Person",
-      "price": 10245.0,
+      "price": 10495.0,
       "reference_price": 11495.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/GovKingFGNew-Front.png?v=1751039846",
@@ -9296,10 +9478,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/governor-king-front-glass",
-          "price": 10245.0,
+          "price": 10495.0,
           "reference_price": 11495.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -9309,7 +9491,7 @@
       "brand": "Salus Saunas",
       "model": "SAN08M009",
       "title": "Grand Governor Traditional Outdoor Sauna - 6 Person",
-      "price": 11995.0,
+      "price": 13995.0,
       "reference_price": 13995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/SaunaImages-NEW_2_a12e9448-734d-4284-81b0-06abd7449885.png?v=1775740481",
@@ -9323,10 +9505,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/grand-governor",
-          "price": 11995.0,
+          "price": 13995.0,
           "reference_price": 13995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -9336,7 +9518,7 @@
       "brand": "Salus Saunas",
       "model": "SAN08M009F",
       "title": "Grand Governor Front Glass Traditional Outdoor Sauna - 6 Person",
-      "price": 12995.0,
+      "price": 14995.0,
       "reference_price": 14995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/GGFGFRONT.png?v=1773771691",
@@ -9350,10 +9532,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/grand-governor-front-glass",
-          "price": 12995.0,
+          "price": 14995.0,
           "reference_price": 14995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -9363,7 +9545,7 @@
       "brand": "Salus Saunas",
       "model": "SAN08M010",
       "title": "Governor Mini Traditional Outdoor Sauna - 2 Person",
-      "price": 6695.0,
+      "price": 6995.0,
       "reference_price": 7495.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/GovernorMini-RevisedHandle_Hinges_1_1.png?v=1761151264",
@@ -9377,10 +9559,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/governor-mini-traditional-outdoor-sauna",
-          "price": 6695.0,
+          "price": 6995.0,
           "reference_price": 7495.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -9390,7 +9572,7 @@
       "brand": "Salus Saunas",
       "model": "SAN08M010F",
       "title": "Governor Mini Front Glass Traditional Outdoor Sauna - 2 Person",
-      "price": 7195.0,
+      "price": 7495.0,
       "reference_price": 7995.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/GovernorMiniFG-RevisedHandle_Hinges_1.png?v=1769924617",
@@ -9404,10 +9586,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/governor-mini-front-glass-traditional-outdoor-sauna",
-          "price": 7195.0,
+          "price": 7495.0,
           "reference_price": 7995.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -9417,7 +9599,7 @@
       "brand": "Salus Saunas",
       "model": "SAN08M011",
       "title": "Solis Traditional Outdoor Sauna - 3 Person",
-      "price": 12999.0,
+      "price": 13999.0,
       "reference_price": 13999.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/afe73914-b5ff-4539-a290-abc9045b8f76.png?v=1760813156",
@@ -9431,10 +9613,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/solis-traditional-outdoor-sauna-3-person",
-          "price": 12999.0,
+          "price": 13999.0,
           "reference_price": 13999.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -9444,7 +9626,7 @@
       "brand": "Salus Saunas",
       "model": "SAN08M012",
       "title": "Solara Traditional Outdoor Sauna - 6 Person",
-      "price": 14799.0,
+      "price": 15999.0,
       "reference_price": 15999.0,
       "inhouse_url": null,
       "image": "https://cdn.shopify.com/s/files/1/0720/7695/1854/files/95825180-f7aa-4267-a036-b1de3e76ab0e.png?v=1760815164",
@@ -9458,10 +9640,10 @@
         {
           "retailer": "Salus Saunas",
           "url": "https://www.salussaunas.com/products/solara-traditional-outdoor-sauna-6-person",
-          "price": 14799.0,
+          "price": 15999.0,
           "reference_price": 15999.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -9488,7 +9670,7 @@
           "price": 21995.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 54,
@@ -9519,7 +9701,7 @@
           "price": 23995.0,
           "reference_price": null,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 54,
@@ -9557,7 +9739,7 @@
           "price": 4940.0,
           "reference_price": 5208.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Solaci Home",
@@ -9565,7 +9747,7 @@
           "price": 3990.0,
           "reference_price": 5488.89,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 69
@@ -9596,7 +9778,7 @@
           "price": 7940.0,
           "reference_price": 8734.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Solaci Home",
@@ -9604,7 +9786,7 @@
           "price": 6990.0,
           "reference_price": 8400.0,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -9631,7 +9813,7 @@
           "price": 6940.0,
           "reference_price": 7634.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -9664,7 +9846,7 @@
           "price": 8140.0,
           "reference_price": 8954.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 54
@@ -9693,7 +9875,7 @@
           "price": 16980.0,
           "reference_price": 18678.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -9724,7 +9906,7 @@
           "price": 7940.0,
           "reference_price": 9528.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Solaci Home",
@@ -9732,7 +9914,7 @@
           "price": 6990.0,
           "reference_price": 7850.0,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 46
@@ -9760,7 +9942,7 @@
           "price": 26890.0,
           "reference_price": 29579.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -9795,7 +9977,7 @@
           "price": 9450.0,
           "reference_price": 12285.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         },
         {
           "retailer": "Solaci Home",
@@ -9803,7 +9985,7 @@
           "price": 9450.0,
           "reference_price": 14596.0,
           "source_type": "retailer",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 77
@@ -9833,7 +10015,7 @@
           "price": 10800.0,
           "reference_price": 14040.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -9862,7 +10044,7 @@
           "price": 12100.0,
           "reference_price": 15730.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -9891,7 +10073,7 @@
           "price": 12900.0,
           "reference_price": 16770.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -9921,7 +10103,7 @@
           "price": 13500.0,
           "reference_price": 17550.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -9950,7 +10132,7 @@
           "price": 9500.0,
           "reference_price": 12350.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -9979,7 +10161,7 @@
           "price": 10080.0,
           "reference_price": 13104.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 38
@@ -10007,7 +10189,7 @@
           "price": 13800.0,
           "reference_price": 17940.0,
           "source_type": "featured",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 31
@@ -10040,7 +10222,7 @@
           "price": 9799.0,
           "reference_price": 10599.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 64,
@@ -10073,7 +10255,7 @@
           "price": 12799.0,
           "reference_price": 13599.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 57
@@ -10102,7 +10284,7 @@
           "price": 6099.0,
           "reference_price": 6799.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 36
@@ -10131,7 +10313,7 @@
           "price": 6999.0,
           "reference_price": 7699.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 36
@@ -10166,7 +10348,7 @@
           "price": 10799.0,
           "reference_price": 11599.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71
@@ -10195,7 +10377,7 @@
           "price": 13699.0,
           "reference_price": 14499.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 57,
@@ -10229,7 +10411,7 @@
           "price": 11799.0,
           "reference_price": 12499.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 46
@@ -10259,7 +10441,7 @@
           "price": 15599.0,
           "reference_price": 16399.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 46
@@ -10288,7 +10470,7 @@
           "price": 6499.0,
           "reference_price": 6699.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 36
@@ -10315,7 +10497,7 @@
           "price": 51099.0,
           "reference_price": 51999.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -10342,7 +10524,7 @@
           "price": 45799.0,
           "reference_price": 46699.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 23
@@ -10373,7 +10555,7 @@
           "price": 4999.0,
           "reference_price": 5599.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 50
@@ -10404,7 +10586,7 @@
           "price": 5599.0,
           "reference_price": 6199.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 71,
@@ -10439,7 +10621,7 @@
           "price": 6299.0,
           "reference_price": 6999.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 50
@@ -10470,7 +10652,7 @@
           "price": 7799.0,
           "reference_price": 8599.0,
           "source_type": "manufacturer-direct",
-          "checked_at": "2026-11-30"
+          "checked_at": "2026-12-07"
         }
       ],
       "data_completeness": 50
